@@ -1,0 +1,31 @@
+Free stock images used on this site (Unsplash / Pexels licenses — free for commercial use).
+https://unsplash.com/license
+https://www.pexels.com/license/
+
+PROJECTS
+security-cctv.jpg      — Turquo Cabbit — https://unsplash.com/photos/D8oM9i9LwJI
+networking-cabling.jpg — https://unsplash.com/photos/photo-1597852074816-d933c7d2b988
+grms-hotel.jpg         — https://unsplash.com/photos/photo-1611892440504-42a792e24d32
+energy-monitoring.jpg  — https://unsplash.com/photos/photo-1460925895917-afdab827c52f
+automation-doors.jpg   — Julia Taubitz — https://unsplash.com/photos/RAfmE87i0_Y
+telecom-systems.jpg    — https://unsplash.com/photos/photo-1516321318423-f06f85e504b3
+electrical-panel.jpg   — https://unsplash.com/photos/photo-1621905252507-b35492cc74b4
+technical-server.jpg   — https://unsplash.com/photos/photo-1558494949-ef010cbdcc31
+multi-discipline.jpg   — https://unsplash.com/photos/photo-1486406146926-c627a92ad1ab
+
+HERO
+hero/bright-01.jpg     — Abu Dhabi mosque daytime — Unsplash — https://unsplash.com/photos/photo-1578895101408-1a36b834405b
+hero/bright-02.jpg     — Abu Dhabi skyline clear day — Pexels (Sergey Guk) — https://www.pexels.com/photo/abu-dhabi-skyline-on-a-clear-day-28448972/
+hero/bright-03.jpg     — Etihad Towers Abu Dhabi daytime — Pexels — https://www.pexels.com/photo/19965889/
+hero/bright-04.jpg     — Abu Dhabi Corniche sunny walkway — Pexels (Sergei Gussev) — https://www.pexels.com/photo/sunny-day-on-abu-dhabi-corniche-walkway-39648675/
+hero/abu-dhabi.jpg     — Abu Dhabi night skyline (Emirates Palace & Etihad Towers) — Wikimedia Commons, CC BY-SA 4.0 — https://commons.wikimedia.org/wiki/File:Skyline_of_Abu_Dhabi_by_night.jpg
+hero/city-night.jpg    — Dubai skyline — https://unsplash.com/photos/photo-1512453979798-5ea266f8880c
+hero/server-glow.jpg   — Server room — https://unsplash.com/photos/photo-1558494949-ef010cbdcc31
+
+SECTIONS
+sections/modern-building.jpg  — https://unsplash.com/photos/photo-1486406146926-c627a92ad1ab
+sections/hotel-room.jpg       — https://unsplash.com/photos/photo-1611892440504-42a792e24d32
+sections/network-cables.jpg   — https://unsplash.com/photos/photo-1597852074816-d933c7d2b988
+sections/office-lobby.jpg     — https://unsplash.com/photos/photo-1497366216548-37526070297c
+sections/security-cam.jpg     — https://unsplash.com/photos/photo-1557597774-9d273605dfa9
+sections/energy-dashboard.jpg — https://unsplash.com/photos/photo-1460925895917-afdab827c52f

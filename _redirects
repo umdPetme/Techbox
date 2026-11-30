@@ -1,0 +1,2 @@
+# Prefer explicit HTML routes; do not soft-serve index for crawl files.
+# www → apex is handled in functions/_middleware.js

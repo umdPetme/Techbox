@@ -1,0 +1,10 @@
+node_modules
+.wrangler
+.removed_unused_backup
+Archive.zip
+package-lock.json
+.git
+.DS_Store
+*.log
+.cursor
+agent-transcripts

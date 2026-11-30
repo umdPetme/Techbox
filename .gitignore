@@ -1,0 +1,7 @@
+node_modules/
+.wrangler/
+.removed_unused_backup/
+Archive.zip
+.DS_Store
+*.log
+.cursor/
